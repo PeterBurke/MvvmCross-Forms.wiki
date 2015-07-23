@@ -26,9 +26,6 @@ So many shops preferred alternatives to Xamarin such as Apache Cordova.
 
 Xamarin Forms was introduced in Xamarin 3 on May 28, 2014. It is based on the Model View ViewModel pattern, where the each View has a two way binding to a ViewModel. When you update the View on screen, the ViewModel is automatically updated and vice versa. Xamarin Forms came with its own set of visual elements (mostly mapped to the equivalent in the native platform) so it became possible to write the View just once and have it work on all targets. With this innovation the amount of platform specific coding reduced from 20% to about 5%.
 
-**Xamarin Forms and MvvMCross a Good Fit**
-
-
 **New Platform Targets introduced**
 
 On Apr 29, 2015 Microsoft released Visual Studio 2015 RC and this included Xamarin Cross Platform development introducing two new platform targets: Windows 8.1 (sometimes referred to as WinRT or WinRT Tablet) and Windows Phone 8.1 (the original windows phone target is based on Silverlight and is still available, this target does not use Silverlight).
