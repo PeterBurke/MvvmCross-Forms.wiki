@@ -19,3 +19,7 @@ Examples:
 - **Device.GetNamedSize** used for getting fonts using device relative sizing.
 
 With the exception of OnPlatform these static functions cannot be used directly in XAML. However you can write a small static class and then use them in XAML Resource dictionaries. We should demonstrate this latter.
+
+Shared Project though can be useful when writing platform level code that needs to be varied slightly depending on the target platform. For example if you need to create a file to hold a database or a secret each OS has a different file system location for that, and if you need to apply encryption while the device is code locked to protect a secret and exposure via Jailbreaking, again each OS is different. But all platforms can be coded in a shared project including "#ifdef" sections where the platforms differ. This makes the code more maintainable because you can then see all of your platform at once.
+
+Again we should demonstrate this later.
