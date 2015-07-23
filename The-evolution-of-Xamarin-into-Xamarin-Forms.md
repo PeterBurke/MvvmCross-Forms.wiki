@@ -13,10 +13,10 @@ With reference to the Model View Controller pattern, the PCL contained "Model" a
 
 ![Common and platform code](https://github.com/PeterBurke/MvvmCross-Forms/blob/master/WikiImages/Codings.png)
 
-When it came to coding the View on each platform, each had its own set of visual elements and own design tools like Xcode for iOS. So all told, in order to build for all three platforms, we had to repeat 20% three times so in fact we had:
+When it came to coding the View on each platform, each had its own set of visual elements and own design tools like Xcode for iOS. So all told, in order to build for all three platforms, we had to repeat 20% three times so in fact for a break down of coding effort we had:
 
-- coding of the PCL 57% of the effort
-- coding the View 43%. 
+- coding of the PCL 57%
+- coding the View 43% 
 
 With new targets like Windows 8.1 Tablet and Windows 10 Universal plus different presentations for small and large screens, the percentage of effort required to write the view increases to more than 60%.
 
