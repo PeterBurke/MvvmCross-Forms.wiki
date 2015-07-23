@@ -22,14 +22,12 @@ With new targets like Windows 8.1 Tablet and Windows 10 Universal plus different
 
 So many shops preferred alternatives to Xamarin such as Apache Cordova. 
 
+**Enter Xamarin Forms**
+
 Xamarin Forms was introduced in Xamarin 3 on May 28, 2014. It is based on the Model View ViewModel pattern, where the each View has a two way binding to a ViewModel. When you update the View on screen, the ViewModel is automatically updated and vice versa. Xamarin Forms came with its own set of visual elements (mostly mapped to the equivalent in the native platform) so it became possible to write the View just once and have it work on all targets. With this innovation the amount of platform specific coding reduced from 20% to about 5%.
 
 **Xamarin Forms and MvvMCross a Good Fit**
 
-Xamarin Forms and MvvMCross are a very good fit because they are both based on the MvvM pattern. Also because MvvMCross has a system of plugins, the requirement for 5% platform coding can be reduced further. Many common situations where you need to create platform specific code have already been solved via MvvMCross plugins. Examples:
-- **WebBrowser:** access information off the Web available in HTML pages,
-- **Text Messaging:** send a Text Message to a phone number
-- **SQLite:** SQLite stores its data in a file but each native file system is different, additionally some targets already include SQLite as part of the operating system and some do not. The MvvMCross SQLite Plugin takes care of these interfacing issues so that you only need to be concerned about how you use SQLite in you PCL.
 
 **New Platform Targets introduced**
 
