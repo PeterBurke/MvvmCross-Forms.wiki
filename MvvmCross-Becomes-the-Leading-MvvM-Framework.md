@@ -1,3 +1,5 @@
+Xamarin Forms is the View in the Model View ViewModel. To use Xamarin Forms you need an MvvM framework.
+
 The [Model View ViewModel Pattern](https://en.wikipedia.org/wiki/Model_View_ViewModel) was developed at Microsoft specifically to simplify event-driven programming of user interfaces—by exploiting features of Windows Presentation Foundation (WPF) (Microsoft's .NET graphics system) and Silverlight (WPF's Internet application derivative).
 
 ![MvvM](https://upload.wikimedia.org/wikipedia/commons/8/87/MVVMPattern.png)
@@ -8,7 +10,9 @@ It shows the View and the ViewModel, essentially free standing components that a
 
 Data elements be they stored in a database or say Created, Retrieved, Updated and Deleted via a Restful web service or some other means form the Model. Typically there will be a set of data models each able to be encoded into a Class Object. The ViewModel will include these model classes in its own workings.
 
-**MvvMCross**
+There are several MvvM Frameworks to choose between. The most comprehensive being MvvmCross.
+
+**MvvmCross**
 
 MvvmCross not only fully implements the MvvM Pattern it also has additional features that simplify coding Apps.
 
@@ -32,4 +36,12 @@ For  MvvmCross to work with Xamarin Forms we needed to develop a set of componen
 
 Then in order to make it easy for developers to fast track into MvvmCross Xamarin Forms we needed to develop a set of example solutions together with a Wiki that takes them through the technology example by example. The examples can then be cloned and adapted as a starting point for a solution.
 
-This work is now under way.  
+This work is now under way.
+
+**Xamarin Forms and MvvMCross a Good Fit**
+
+Xamarin Forms and MvvMCross are a very good fit because they are both based on the MvvM pattern. Also because MvvMCross has a system of plugins, the requirement for 5% platform coding can be reduced further. Many common situations where you need to create platform specific code have already been solved via MvvMCross plugins. Examples:
+- **WebBrowser:** access information off the Web available in HTML pages,
+- **Text Messaging:** send a Text Message to a phone number
+- **SQLite:** SQLite stores its data in a file but each native file system is different, additionally some targets already include SQLite as part of the operating system and some do not. The MvvMCross SQLite Plugin takes care of these interfacing issues so that you only need to be concerned about how you use SQLite in you PCL.
+  
