@@ -1,0 +1,3 @@
+Navigation in MvvM is all about executing a command that moves you from one Page to another. In the simplest of situations there is a one to one relationship between Page classes and View Model classes and when you navigate your current Page and ViewModel are disposed and you move to a new Page and ViewModel.
+
+Is there any situation where Page and ViewModel are not one to one, e.g. one ViewModel with multiple Pages to choose from?
