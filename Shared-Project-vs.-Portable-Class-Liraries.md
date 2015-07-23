@@ -4,7 +4,7 @@ With C# Views it is possible to write the MvvM either as a PCL or as a shared pr
 
 However [Xamarin PCL](http://developer.xamarin.com/guides/cross-platform/xamarin-forms/working-with/platform-specifics/) achieves a similar outcome using a class known as the Device. This class although part of the Portable Class Library has methods that return different values depending on the native platform your App is installed on.
 
-The Device static class is available in both C# ans XAML coding if you know how to use it.
+The Device static class is available in both C# and XAML coding if you know how to use it.
 
 In our view then, the MvvM should always be coded in a PCL. In a later example though we will demonstrate how a solution based on PCL can also make use of a shared project to native platform interfacing.
 
