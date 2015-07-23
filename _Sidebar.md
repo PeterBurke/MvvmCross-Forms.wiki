@@ -6,6 +6,6 @@
 
 * [Xamarin Forms Csharp or XAML?](/PeterBurke/MvvmCross-Forms/wiki/Xamarin-Forms-Csharp-or-XAML%3F)
 
-* [Shared-Projects vs. Portable Class Libraries](https://github.com/PeterBurke/MvvmCross-Forms/wiki/Shared-Project-vs.-Portable-Class-Liraries)
+* [Shared Projects vs. Portable Class Libraries](https://github.com/PeterBurke/MvvmCross-Forms/wiki/Shared-Project-vs.-Portable-Class-Liraries)
 
 * [Example001CSharp Basic CSharp Form and Navigation](/PeterBurke/MvvmCross-Forms/wiki/Example001CSharp-Basic-CSharp-Form-and-Navigation)
