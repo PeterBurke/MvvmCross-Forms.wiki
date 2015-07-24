@@ -1,1 +1,0 @@
-This example comes in two forms: C# Pages and and XAML Pages. You can compare code between these two examples to see for yourself what changes.
