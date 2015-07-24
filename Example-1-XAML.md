@@ -1,1 +1,1 @@
-Yada Yada
+The same example but with pages written in XAML.
