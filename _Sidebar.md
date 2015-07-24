@@ -10,4 +10,6 @@
 
 * [MvvMCross Navigation and Pageflow](https://github.com/PeterBurke/MvvmCross-Forms/wiki/About-MvvM-Navigation-and-Pageflow)
 
+* [Two Core Classes That You Must Maintain in an MvvmCross-Forms App](https://github.com/PeterBurke/MvvmCross-Forms/wiki/Two-Core-Classes-That-You-Must-Maintain-in-an-MvvmCross-Forms-App)
+
 * [Example001CSharp Basic CSharp Form and Navigation](/PeterBurke/MvvmCross-Forms/wiki/Example001CSharp-Basic-CSharp-Form-and-Navigation)
