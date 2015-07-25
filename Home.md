@@ -25,4 +25,3 @@ From here we plan to release a second sample originally written by one of us [To
 There are a number of possibilities for the future. We are looking at adding automated testing to the samples specifically [Xamarin UITest](http://developer.xamarin.com/guides/testcloud/uitest/intro-to-uitest/). This is an advanced form of testing where each form element is given an identifier so that UITest can simulate sending input to these elements and reading back outputs.
 
 We can be guided by your feedback as to anything you would like demonstrated, please raise an issue against the [MvvmCross-Forms issues page](https://github.com/MvvmCross/MvvmCross-Forms/issues).
-
