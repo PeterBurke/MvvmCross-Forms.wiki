@@ -4,7 +4,7 @@
 
 * [MvvmCross Becomes the Leading MvvM Framework](/PeterBurke/MvvmCross-Forms/wiki/MvvmCross-Becomes-the-Leading-MvvM-Framework)
 
-* [Xamarin Forms Csharp or XAML?](/PeterBurke/MvvmCross-Forms/wiki/Xamarin-Forms-Csharp-or-XAML%3F)
+* [Xamarin Forms Csharp or XAML](/PeterBurke/MvvmCross-Forms/wiki/Xamarin-Forms-Csharp-or-XAML)
 
 * [Shared Projects vs. Portable Class Libraries](https://github.com/PeterBurke/MvvmCross-Forms/wiki/Shared-Project-vs.-Portable-Class-Liraries)
 
