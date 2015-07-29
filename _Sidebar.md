@@ -14,6 +14,6 @@
 
 * [Example 1 Very Simple Example Demonstrating Setup, MvvM Binding and ViewModel Navigation](/PeterBurke/MvvmCross-Forms/wiki/Example-1-Very-Simple-Example-Demonstrating-Setuo,--MvvM-Binding-and-ViewModel-Navigation)
 
-    * [C#]/PeterBurke/MvvmCross-Forms/wiki/Example-1-C%23)
+    * [C#](/PeterBurke/MvvmCross-Forms/wiki/Example-1-C%23)
 
     * [XAML](/PeterBurke/MvvmCross-Forms/wiki/Example-1-XAML)
